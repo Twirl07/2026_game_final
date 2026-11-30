@@ -12,8 +12,7 @@ This is the code for my final project.
 1. Once the game is running, pick a map to race on.
 2. As soon as the map is selected, you have three seconds until your time has started.
 3. Use the arrow keys to move your car and stay on the track.
-4. Use space to drift and speed up your car on the turns!
-5. Pass the finish line before the other racers to end your time.
-6. Win or Lose, Race again!!
+4. Pass the finish line before the other racers to end your time.
+5. Win or Lose, Race again!!
 
 ### Features NPC Movement and multiple maps.
