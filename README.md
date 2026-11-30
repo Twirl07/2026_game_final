@@ -15,3 +15,5 @@ This is the code for my final project.
 4. Use space to drift and speed up your car on the turns!
 5. Pass the finish line before the other racers to end your time.
 6. Win or Lose, Race again!!
+
+### Features NPC Movement and multiple maps.
