@@ -16,17 +16,17 @@ This is the code for my final project.
 5. Win or Lose, Race again!!
 
 ### Features
-Keyboard King (+2)
-Tiler (+2) -the grass is a tile + the background is a tile matrix
-Sound Blaster (+2) -when you start to move the engine noises start
-Level up (+4) -multiple maps to choose from at menu
-Points-R-Us / Tick Tock (+2) -Race time 
-Tricky Trig (+4) -the turning mechanics 
-Terminator (+4) -NPC cars stay on track and race you
-Shifting screens (+2) -Menu, gameplay, end screen
-Fancy Font (+1) -font for the menus
-The walls are hard (+4) -The walls are constraints but you are able to go through the finish
-Main Menu (+3) - Map Selection
-Physical (+4) - Grass or off track will slow your car down and collisions on the walls
+1. Keyboard King (+2)
+2. Tiler (+2) -the grass is a tile + the background is a tile matrix
+3. Sound Blaster (+2) -when you start to move the engine noises start
+4. Level up (+4) -multiple maps to choose from at menu
+5. Points-R-Us / Tick Tock (+2) -Race time 
+6. Tricky Trig (+4) -the turning mechanics 
+7. Terminator (+4) -NPC cars stay on track and race you
+8. Shifting screens (+2) -Menu, gameplay, end screen
+9. Fancy Font (+1) -font for the menus
+10. The walls are hard (+4) -The walls are constraints but you are able to go through the finish
+11. Main Menu (+3) - Map Selection
+12. Physical (+4) - Grass or off track will slow your car down and collisions on the walls
 ---
 Total: 34
